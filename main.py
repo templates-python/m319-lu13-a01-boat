@@ -1,6 +1,12 @@
+"""Main program that creates, prints and sorts boats."""
+
+
 from boat import Boat
 def main():
 
+    """
+    Creates some boats and prints them.
+    """
     boats = [Boat(make='Sealine', model='S34', year=2019, length=12.5, serial_number='123456789'),
             Boat(make='Bavaria', model='Cruiser 41', year=2018, length=12.5, serial_number='987654321'),
             Boat(make='Jeanneau', model='Sun Odyssey 349', year=2017, length=11.5, serial_number='456789123'),
